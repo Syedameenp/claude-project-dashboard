@@ -1,0 +1,8 @@
+# Claude history and dashboard data are private
+*.jsonl
+projects.json
+.claude/
+
+__pycache__/
+*.pyc
+.env
