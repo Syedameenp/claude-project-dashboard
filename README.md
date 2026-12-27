@@ -2,6 +2,8 @@
 
 A local dashboard for every folder you have used [Claude Code](https://claude.com/claude-code) in. Find a project, see its past sessions, and pick up where you left off.
 
+![The dashboard, with projects on the left and the selected project's sessions on the right](picture/screenshots/dashboard.png)
+
 - **Resume** a past session, or start a **new session**, in its own terminal window
 - **Open the folder** in VS Code or File Explorer
 - **Search** by project name, path or session title
